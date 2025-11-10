@@ -1,0 +1,250 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f5;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+.cv-container {
+  display: flex;
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* COLONNES */
+.left-column {
+  width: 35%;
+  background-color: #e9fef0;
+  padding: 25px;
+  border-right: 3px solid #b9ffce;
+}
+
+.right-column {
+  width: 65%;
+  padding: 25px;
+  background-color: #ffffff;
+}
+
+/* SECTIONS */
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #00a36c;
+  border-bottom: 2px solid #b9ffce;
+  padding-bottom: 5px;
+}
+
+.job h3 {
+  margin: 10px 0 5px;
+  color: #007e3c;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* Contact */
+.contact ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.contact li {
+  margin-bottom: 8px;
+}
+
+
+
+.notifications-container {
+  width: 320px;
+  height: auto;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+
+.dad-joke {
+  padding: 1rem;
+  border-radius: 0.375rem;
+  background-color: rgba(58, 226, 235, 0.786);
+}
+
+.dad-joke-svg {
+  color: rgb(255, 255, 255);
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.dad-joke-prompt-wrap {
+  margin-left: 0.75rem;
+}
+
+.dad-joke-prompt-heading {
+  font-weight: bold;
+  color: rgb(57, 55, 54);
+}
+
+.dad-joke-prompt {
+  margin-top: 0.5rem;
+  color: rgb(57, 55, 54);
+}
+
+.dad-joke-button-container {
+  display: flex;
+  margin-top: 0.875rem;
+  margin-bottom: -0.375rem;
+  margin-left: -0.5rem;
+  margin-right: -0.5rem;
+}
+
+.dad-joke-button-main {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  background-color: #F75404;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: bold;
+  border-radius: 0.375rem;
+  border: none
+}
+
+.dad-joke-button-main:hover {
+  background-color: #D1410C;
+}
+
+.card {
+  background-color: #e4e4e4;
+  border-radius: 15px;
+  box-shadow: 10px 10px 20px #c4c4c4,
+              -10px -10px 20px #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 4px;
+}
+
+.button {
+  background-color: #e4e4e4;
+  border: none;
+  border-radius: 10px;
+  box-shadow: inset 5px 5px 5px #c4c4c4,
+              inset -5px -5px 5px #ffffff;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 3px;
+  padding: 10px;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  box-shadow: none;
+}
+
+.svg {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+}
+
+.card .Explore {
+  color: #3035cb;
+}
+
+.card .Explore:hover {
+  background-color: #3035cb;
+  color: #e4e4e4;
+}
+
+.card .Explore svg {
+  fill: #3035cb;
+}
+
+.card .Explore:hover svg {
+  fill: #e4e4e4;
+}
+
+.card .Post {
+  color: #333;
+}
+
+.card .Post:hover {
+  background-color: #333;
+  color: #e4e4e4;
+}
+
+.card .Post svg {
+  fill: #333;
+}
+
+.card .Post:hover svg {
+  fill: #e4e4e4;
+}
+
+.card .Chat {
+  color: #b82323;
+}
+
+.card .Chat:hover {
+  background-color: #b82323;
+  color: #e4e4e4;
+}
+
+.card .Chat svg {
+  fill: #b82323;
+}
+
+.card .Chat:hover svg {
+  fill: #e4e4e4;
+}
+
+
+/* From Uiverse.io by Spacious74 */ 
+.bgblue {
+  background: linear-gradient(135deg, #000000f5, #3a4b8a, #ffffff98);
+  padding: 1px;
+  border-radius: 1.2rem;
+  box-shadow: 0px 1rem 1.5rem -0.9rem #000000e1;
+  max-width: 700px;
+}
+
+.card2 {
+  font-size: 1rem;
+  color: #000000;
+  background: linear-gradient(135deg, #00a36c 0%, rgba(58, 226, 235, 0.786) 43%, #00a36c 100%);
+  padding: 1.5rem;
+  border-radius: 1.2rem;
+
+}
